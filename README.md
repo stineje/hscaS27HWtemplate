@@ -1,2 +1,2 @@
-# hsca-s27-template
-Template for HW
+# hscaS27HWQtemplate
+Template respository for HW for Spring 2027 HSCA class
