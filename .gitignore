@@ -1,0 +1,44 @@
+# Ignore compiled files
+*.o
+*.vvp
+*.vcd
+*.out
+*.log
+
+# Ignore simulation tool temporary files
+work/
+*.sim
+*.fsdb
+*.wlf
+*.ini
+
+# Ignore Vivado/Quartus/ModelSim/other tool folders
+.sim/
+*.jou
+*.pb
+*.runs/
+*.cache/
+*.webtalk/
+*.xpr
+*.qpf
+*.qsf
+*.rpt
+
+# Ignore system files
+.DS_Store
+*.swp
+*.bak
+*.tmp
+
+# LaTeX build files
+*.aux
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# Multiplier sweep output (make sweep)
+synth/build/
+synth/results.csv
+synth/results.png
+__pycache__/
